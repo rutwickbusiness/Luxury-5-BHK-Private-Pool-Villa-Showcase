@@ -1,0 +1,6 @@
+{
+  "name": "Luxury 5 BHK Private Pool Villa Showcase",
+  "description": "A premium, responsive showcase website for a luxury 5 BHK Private Pool Villa featuring glassmorphism, rounded corners, beautiful typography, an interactive floor plan, and dynamic booking options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
